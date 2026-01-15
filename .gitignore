@@ -1,0 +1,18 @@
+# ===== Frontend (React) =====
+font-end/node_modules/
+font-end/dist/
+font-end/build/
+font-end/.env
+
+# ===== Backend (Java / Maven) =====
+back-end/target/
+back-end/*.log
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
